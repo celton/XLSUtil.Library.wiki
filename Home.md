@@ -13,4 +13,4 @@ Para tal, será utilizada a planilha desse link.
 
 Essa é a estrutura dela:
 
-![](https://doc-10-cc-docs.googleusercontent.com/docs/securesc/9enhve87eqvcglm8it7iid7k87uomkgn/fj5720rccrhl1ff52lemqfiuuuvcgqon/1505757600000/18290413846909979487/18290413846909979487/0B1PRgwnYGTNETktha2g1SzdBbXM)
+![](https://pjlu5q-ch3302.files.1drv.com/y4p96YiaewZBmEHegVs2iQQ3JbPlj_VBp3TbLBxCAuIB8mJcOWnYTIPrwjt1E9w9eKtC12upcVinSlW-8QPwMoRTXyQ8MgEpy5qN3Pc25QwWkeLErO9sRvttti5SAKj33cCL-I3dGL-E1vTgoQtL6pBCV8ykiGuDOlnwzugef9Jt9RSKqyNomjrAg1MSczqlLwLnXkBZgCadZa5XShsqPbePg/Excel%20Customer.png)
