@@ -13,5 +13,5 @@ Para tal, será utilizada a planilha desse link.
 
 Essa é a estrutura dela:
 
-![](https://pjlu5q-ch3302.files.1drv.com/y4p96YiaewZBmEHegVs2iQQ3JbPlj_VBp3TbLBxCAuIB8mJcOWnYTIPrwjt1E9w9eKtC12upcVinSlW-8QPwMoRTXyQ8MgEpy5qN3Pc25QwWkeLErO9sRvttti5SAKj33cCL-I3dGL-E1vTgoQtL6pBCV8ykiGuDOlnwzugef9Jt9RSKqyNomjrAg1MSczqlLwLnXkBZgCadZa5XShsqPbePg/excelcustomer.png?psid=1)
+![](https://pzlu5q-ch3302.files.1drv.com/y4powZWia25igIiWruG1lwv8n_FXcgtZOmfHPL9jkt5-DFTqc9iLT7FNyYfZ8KMYIMe2m_WY4CfLjBYNrg5r2L_grog4W2JnneQsd0R_rz--U7p7AlR36mLNmf7QdXwMB8CmSD3PKrBExuSLBUcgcgauQdg3wy2EKyieBlk1iqMMPAK9p6vozhPQGECyIYftY3N-I9XTu1DiDDggJvAZpJ_IA/QuickWatch%20Customer%20List.png?psid=1)
 
